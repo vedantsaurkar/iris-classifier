@@ -1,0 +1,5 @@
+{
+  "name": "Iris Classifier Dashboard",
+  "description": "A Streamlit-inspired interactive dashboard for Iris dataset classification using k-Nearest Neighbors.",
+  "requestFramePermissions": []
+}
